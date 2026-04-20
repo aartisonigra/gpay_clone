@@ -1,0 +1,81 @@
+name: gpay_clone
+description: "A professional GPay Clone with AI Voice Assistant and Analytics."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.0.0 # Standard SDK compatible with most packages
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+  # 📊 Spending Analytics (Elite Feature)
+  fl_chart: ^0.70.0 
+
+  # 🔄 Background Tasks & Notifications
+  workmanager: ^0.5.2
+  flutter_local_notifications: ^18.0.1 
+  firebase_messaging: ^15.2.10
+
+  # 🎙️ Voice & AI Features (Aarti AI Assistant)
+  speech_to_text: ^6.6.2         # Voice commands
+  flutter_tts: ^4.0.2            # Bot Voice response
+  google_generative_ai: ^0.4.0   # Gemini AI integration
+  
+  # 🛠️ Core Functional Tools (QR & Animations)
+  mobile_scanner: ^5.2.3         # QR Scanning
+  lottie: ^3.1.0                 # Smooth Animations (Bus/Success)
+  confetti: ^0.7.0               # Payment Success Celebration
+  qr_flutter: ^4.1.0             # QR Generation
+  scratcher: ^2.5.0              # Rewards / Scratch Cards
+  
+  # 📍 Location & Real Map Tracking (Bus & Stores)
+  google_maps_flutter: ^2.10.0   # Real Map (2D/3D View)
+  geolocator: ^13.0.2            # Location Services (Fraud Detection)
+  geocoding: ^3.0.0              # Lat/Long to City name conversion
+  
+  # 📑 Documents & Storage
+  pdf: ^3.10.8                   # Transaction PDF
+  printing: ^5.11.1              # PDF Printing
+  path_provider: ^2.1.2          # Storage access
+
+  # 🔥 Firebase Suite
+  firebase_core: ^3.10.1
+  firebase_auth: ^5.4.1
+  cloud_firestore: ^5.6.2
+  google_sign_in: ^6.2.2
+  image_picker: ^1.1.2           # Profile & Receipt scan
+  google_mlkit_text_recognition: ^0.13.1  # Receipt OCR Scanner
+
+  # 🌐 Networking & Formatting
+  http: ^1.2.0
+  intl: ^0.20.2                  # Currency & Date formatting (₹ Symbols)
+  font_awesome_flutter: ^10.7.0  # Extra Icons (Bus, Electric, DTH)
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  # 🖼️ Assets Section
+  assets:
+    - assets/images/alice.jpg
+    - assets/images/bob.jpg
+    - assets/images/charlie.jpg
+    - assets/images/david.jpg
+    - assets/images/eva.jpg
+    - assets/images/frank.jpg
+    - assets/images/grace.jpg
+    - assets/images/hannah.jpg
+    - assets/images/logo.png
+    - assets/images/payment_logo.png
+    - assets/images/profile_logo.png
+    - assets/images/download-removebg-preview.png
+    # - assets/lottie/success.json  # ભવિષ્યમાં લોટી ફાઈલ માટે
+    # - assets/lottie/bus_animation.json

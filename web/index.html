@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <base href="$FLUTTER_BASE_HREF">
+
+  <meta charset="UTF-8">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="description" content="GPay Clone with Firebase">
+
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="gpay_clone">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+
+  <link rel="icon" type="image/png" href="favicon.png"/>
+
+  <title>gpay_clone</title>
+  <link rel="manifest" href="manifest.json">
+
+  <meta name="google-signin-client_id" content="137759001442-222kpnsg4iqrvph2sob8rsg8fjk0ivp0.apps.googleusercontent.com">
+
+  <script>
+    // Aa script browser ne "HTML Renderer" vaparva majboor karshe jethi Gemini block na thay
+    window.flutterWebRenderer = "html";
+  </script>
+</head>
+<body>
+
+  <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-firestore-compat.js"></script>
+
+  <script>
+    // 🔥 Firebase Configuration
+    const firebaseConfig = {
+      apiKey: "AIzaSyBCSi2Rsqtr-GuJLTQVJeGELlpWkelz1kg",
+      authDomain: "gpay-clone-3304c.firebaseapp.com",
+      projectId: "gpay-clone-3304c",
+      storageBucket: "gpay-clone-3304c.firebasestorage.app",
+      messagingSenderId: "137759001442",
+      appId: "1:137759001442:web:e433d95c0bd4f683d7fa3b",
+      measurementId: "G-GB74YY66K0"
+    };
+    
+    // Initialize Firebase
+    if (!firebase.apps.length) {
+      firebase.initializeApp(firebaseConfig);
+      console.log("Firebase Initialized Successfully");
+    }
+  </script>
+
+  <script src="flutter_bootstrap.js"></script>
+
+</body>
+</html>

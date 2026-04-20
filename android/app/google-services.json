@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "75356086149",
+    "project_id": "cloud-storage-dashboard-aarti",
+    "storage_bucket": "cloud-storage-dashboard-aarti.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:75356086149:android:17f54bcbc23bbcbf75eeec",
+        "android_client_info": {
+          "package_name": "com.example.gpay_clone"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD7xjXSNA2s49JqeJN-lNRPc9ClqOd4h-s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
